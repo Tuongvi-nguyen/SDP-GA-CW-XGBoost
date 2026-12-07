@@ -1,0 +1,70 @@
+{
+  "SEED": 42,
+  "N_FOLDS": 5,
+  "THR": 0.5,
+  "XGB_PARAMS": {
+    "n_estimators": 150,
+    "max_depth": 3,
+    "learning_rate": 0.1,
+    "subsample": 1.0,
+    "colsample_bytree": 1.0,
+    "reg_lambda": 1.0,
+    "min_child_weight": 1,
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "tree_method": "hist",
+    "n_jobs": 2,
+    "random_state": 42
+  },
+  "GA": {
+    "epoch": 50,
+    "pop_size": 20,
+    "budget": 100,
+    "selection": "tournament",
+    "k_way": 0.4,
+    "crossover": "uniform",
+    "pc": 0.9,
+    "mutation": "flip",
+    "mutation_multipoints": true,
+    "pm": 0.05,
+    "search_seed": 42,
+    "alpha": 0.99,
+    "penalty": 0.01,
+    "invalid_fitness": 2.0
+  },
+  "CONFIGS": {
+    "TN1": [
+      false,
+      false
+    ],
+    "TN2": [
+      false,
+      true
+    ],
+    "TN3": [
+      true,
+      false
+    ],
+    "TN4": [
+      true,
+      true
+    ]
+  },
+  "METRICS": [
+    "Accuracy",
+    "Precision",
+    "Recall",
+    "F1",
+    "ROC_AUC"
+  ],
+  "VERSIONS": {
+    "python": "3.12.13",
+    "numpy": "1.26.0",
+    "scipy": "1.16.3",
+    "scikit-learn": "1.6.1",
+    "xgboost": "2.1.4",
+    "pandas": "2.2.2",
+    "mealpy": "3.0.3",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.35"
+  }
+}

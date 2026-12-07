@@ -1,0 +1,7 @@
+Nguồn: run_mealpy_20261205_171346/tung_fold.csv
+SHA-256: 10531ab8caeb3c993e4468c08169d7766579956c3ac243e5450c49920d563f0f
+40 dòng; 5 fold/cấu hình.
+Trung bình số học từng chỉ số; STD lưu CSV riêng, không hiển thị trên hình.
+AP lấy trực tiếp từ CSV.
+Thời gian: giá trị Time_s của lần chạy gốc.
+Không huấn luyện lại, không sửa tệp gốc.
